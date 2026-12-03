@@ -1,6 +1,5 @@
 # is-touch-device <sup>[![Version Badge][2]][1]</sup>
 
-[![Build Status][3]][4]
 [![dependency status][5]][6]
 [![dev dependency status][7]][8]
 [![License][license-image]][license-url]
@@ -21,8 +20,6 @@ assert.equal(typeof isTouchDevice(), 'boolean');
 
 [1]: https://npmjs.org/package/is-touch-device
 [2]: http://versionbadg.es/airbnb/is-touch-device.svg
-[3]: https://api.travis-ci.org/airbnb/is-touch-device.svg
-[4]: https://travis-ci.org/airbnb/is-touch-device
 [5]: https://david-dm.org/airbnb/is-touch-device.svg
 [6]: https://david-dm.org/airbnb/is-touch-device
 [7]: https://david-dm.org/airbnb/is-touch-device/dev-status.svg
